@@ -1,0 +1,13 @@
+body {
+    font-family:'Gill Sans', sans-serif;
+}
+
+.barra-superior{
+    color: rgb(45, 55, 72);
+    background-color: rgb(173, 205, 230);
+    padding: 1rem 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
