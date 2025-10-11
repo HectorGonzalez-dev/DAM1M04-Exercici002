@@ -107,3 +107,19 @@ a:hover {
     margin-bottom: 5px; /* Pequeño margen entre tags */
     font-size: 0.9em; /* Letra un poco mas pequeña */
 }
+
+.beneficios {
+    display: flex;
+    margin-top: 30px; /* Un margen para que no quede pegado al hero */
+    justify-content: center; /* Posicionarlas al centro */
+    gap: 40px;               /* Espacio entre los beneficios (?) */
+    background-color: #e8ddff;
+    color: #2e2b3f;
+    padding: 10px 0;
+    font-weight: bold;
+}
+
+ /* Los elementos pares son las estrellas */
+.beneficios p:nth-child(even) {
+  color: #a855f7;
+}
