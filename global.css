@@ -1,10 +1,11 @@
 body {
     font-family:'Gill Sans', sans-serif;
+    margin-top: 70px;
 }
 
 nav {
-    background: #f5f5f5;
-    color: #333;
+    background-color: #efe8fd;
+    color: #2e2b3f;
     border-bottom: 1px solid #e0e0e0;
     padding: 1rem 2rem;
     position: fixed;
@@ -18,8 +19,8 @@ footer {
     bottom: 0;
     left: 0;
     width: 100%;
-    background: #f5f5f5;
-    color: #333;
+    background-color: #efe8fd;
+    color: #2e2b3f;
     padding: 16px;
     text-align: center;
     font-size: 0.9rem;
@@ -33,4 +34,33 @@ a {
 
 a:hover {
     text-decoration: underline;
+}
+
+.div-central {
+    background-color: #fc4242;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero {
+    padding: 2rem 1rem;
+    background-color: #e8ddff;
+    color: #2e2b3f;
+    text-align: center;
+}
+
+.hero button {
+    background-color: #a56eff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background-color: #8c4dff;
+    box-shadow: 0 0 10px #c8a2ff;
 }
