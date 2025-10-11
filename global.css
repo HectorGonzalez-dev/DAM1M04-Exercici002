@@ -1,6 +1,17 @@
+
+html, body {
+    height: 100%;
+    box-sizing: border-box;
+}
+
 body {
     font-family:'Gill Sans', sans-serif;
-    margin-top: 70px; /* El contenido de la página empieza 70px abajo */
+    margin: 0;
+    padding: 0;
+    padding-top: 70px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
 }
 
 /* Barra de navegación de todas las páginas */
@@ -11,22 +22,17 @@ nav {
     padding: 1rem 2rem; /* Paddings para que quede bien */
     position: fixed;
     top: 0;
-    left: 0;
     width: 100%;
 }
 
 /* Footer de todas las páginas */
 footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
     background-color: #efe8fd;
     color: #2e2b3f;
-    padding: 16px; /* Paddings para que quede bien */
-    text-align: center; /* Texto al centro */
-    font-size: 0.9rem; /* La letra un poco más pequeña */
-    border-top: 1px solid #e0e0e0; /* Una pequeña linea arriba del footer */
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 1px solid #e0e0e0;
 }
 
 /* Los enlaces los he puesto asi porque me ha gustado como queda */
@@ -44,6 +50,7 @@ a:hover {
     /* background-color: #fc4242; */
     max-width: 1100px;
     margin: auto;
+    flex: 1 0 auto;
 }
 
 /* El bloque ese de bienvenida */
@@ -121,5 +128,65 @@ a:hover {
 
  /* Los elementos pares son las estrellas */
 .beneficios p:nth-child(even) {
-  color: #a855f7;
+    color: #a855f7;
+}
+
+/* --------- ESTILOS DE PRODUCTOS ----------- */
+
+.filtros {
+    display: flex; /* Los filtros dentro de un flex */
+    justify-content: center; /* Centrados */
+    gap: 15px; /* Espacio entre los filtros */
+    margin-bottom: 20px; /* Margen con los productos */
+}
+
+.filtros span {
+    cursor: pointer;
+    padding: 5px 10px; /* Padding interno de los filtros */
+    background-color: #f3e8ff;
+    color: #4b0082;
+    border-radius: 8px; /* Redondeo */
+    font-weight: bold; /* Negrita */
+    transition: 0.3s; /* Transicion al hover */
+}
+
+.filtros span:hover {
+    background-color: #d9b3ff;
+}
+
+/* Grid de productos */
+.productos {
+    display: flex;
+    margin-bottom: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    flex-wrap: wrap; /* Hace que si no caben en una fila se manden a la de abajo */
+    gap: 20px; /* Espacio entre los elementos */
+    justify-content: center; /* Centrados en sus "celdas" */
+}
+
+/* Tarjetas */
+.tarjeta {
+    cursor: pointer;
+    flex: 1 1 260px; /* Propiedades de las celdas */
+    max-width: 260px; /* Para que no crezcan descontroladamente */
+    background-color: #fff8ff;
+    border-radius: 15px; /* Redondeo */
+    padding: 15px; /* Padding interno */
+    box-shadow: 0 2px 10px rgba(180, 100, 255, 0.2); /* Sombra de las tarjetas */
+    text-align: center; /* Texto al centro */
+    transition: box-shadow 0.3s;
+}
+
+/* La sombra se hace mas grande en el hover */
+.tarjeta:hover {
+    box-shadow: 0 5px 15px rgba(180, 100, 255, 0.4);
+}
+
+/* Contenedor de la imagen */
+.imagen {
+    background-color: #d9b3ff;
+    height: 150px;
+    border-radius: 10px;
+    margin-bottom: 10px;
 }

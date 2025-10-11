@@ -1,0 +1,7 @@
+----------------------------
+Dejado para después
+----------------------------
+
+1. Ver de cambiar los colores de la navbar y que quede mejor
+2. Revisar la parte de beneficios del index.html
+3. Reubicar y optimizar estilos CSS.
