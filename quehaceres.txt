@@ -1,6 +1,0 @@
-----------------------------
-Dejado para después
-----------------------------
-
-2. Revisar la parte de beneficios del index.html
-3. Reubicar y optimizar estilos CSS.

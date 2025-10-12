@@ -1,9 +1,96 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
     <head>
-       <meta charset="UTF-8">
-       <link rel="stylesheet" href="global.css">
-       <title>Inici</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="global.css">
+        <title>Inicio</title>
+        <style>
+            /* Div principal con el contenido de la página */
+            .div-central {
+                /* background-color: #fc4242; */
+                max-width: 1100px;
+                margin: auto;
+                flex: 1 0 auto;
+            }
+
+            /* El bloque ese de bienvenida */
+            .hero {
+                padding: 2rem 1rem; /* Paddings para que quede bien */
+                background-color: #e8ddff;
+                color: #2e2b3f;
+                text-align: center; /* Texto al centro */
+            }
+
+            /* El estilo del botón */
+            .hero button {
+                background-color: #a56eff;
+                color: white;
+                border: none; /* Sin bordes raros */
+                border-radius: 8px; /* Para redondear las esquinas */
+                padding: 10px 20px; /* Paddings para que quede bien */
+                font-size: 16px;
+                cursor: pointer;
+                transition: 0.3s; /* Tiempo de transición al hover */
+            }
+
+            .hero button:hover {
+                background-color: #8c4dff;
+                box-shadow: 0 0 10px #c8a2ff; /* Una sombra por fuera que le da un toque */
+            }
+
+            /* Quitar el margen hacia arriba del h1 que quedaba mal */
+            .hero h1 {
+                margin-top: 0;
+            }
+
+            /* Sección de las tarjetas */
+            .colecciones {
+                display: flex; /* Flex para acomodar las tarjetas en fila */
+                margin-top: 30px; /* Un margen para que no quede pegado al hero */
+                gap: 50px; /* Espacio entre las tarjetas */
+                justify-content: center; /* Posicionarlas al centro */
+            }
+
+            .card {
+                background-color: #f3f2f2;
+                max-width: 160px; /* Ancho maximo de las tarjetas */
+                border-radius: 10px; /* Esquinas redondeadas */
+                padding: 15px; /* Padding interno de las tarjetas */
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra que le da volumen a las tarjetas */
+            }
+
+            /* Para que no quede un espacio raro */
+            .card h3 {
+                margin-top: 0;
+            }
+
+            .tag {
+                display: inline-block; /* Pone las tags en la misma linea */
+                background-color: #d1d0d0;
+                color: #333;
+                border-radius: 5px; /* Redondeo */
+                padding: 3px 8px; /* Padding interno de la tag */
+                margin-right: 5px; /* Pequeño margen entre tags */
+                margin-bottom: 5px; /* Pequeño margen entre tags */
+                font-size: 0.9em; /* Letra un poco mas pequeña */
+            }
+
+            .beneficios {
+                display: flex;
+                margin-top: 30px; /* Un margen para que no quede pegado al hero */
+                justify-content: center; /* Posicionarlas al centro */
+                gap: 40px;               /* Espacio entre los beneficios (?) */
+                background-color: #e8ddff;
+                color: #2e2b3f;
+                padding: 10px 0;
+                font-weight: bold;
+            }
+
+            /* Los elementos pares son las estrellas */
+            .beneficios p:nth-child(even) {
+                color: #a855f7;
+            }
+        </style>
     </head>
     <body>
         <nav>
