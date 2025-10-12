@@ -47,7 +47,7 @@ a:hover {
 
 /* Div principal con el contenido de la página */
 .div-central {
-    background-color: #fc4242;
+    /* background-color: #fc4242; */
     max-width: 1100px;
     margin: auto;
     flex: 1 0 auto;
@@ -193,4 +193,29 @@ a:hover {
 
 .imagen {
     height: 150px;
+}
+
+.div-central-contacto {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Columnas */
+    gap: 50px; /* Separación */
+    /* background-color: #fc4242; */
+    max-width: 1100px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    resize: none; /* Para no hacer cosas raras con la del mensaje */
+}
+
+.mapa {
+    background: #ccc;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }

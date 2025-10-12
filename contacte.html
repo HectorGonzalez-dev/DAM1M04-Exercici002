@@ -12,8 +12,27 @@
             <a href="./contacte.html">Contacto</a>
         </nav>
         
-        <div class="div-central">
+        <div class="div-central-contacto">
+            <form>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nom" required>
 
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <div class="contact-info">
+                <h2>Información de contacto</h2>
+                <p><strong>Dirección:</strong> Calle Mist 123, Barrok</p>
+                <p><strong>Horario:</strong> Lunes-Viernes 9:00 - 18:00</p>
+                <p><strong>Teléfono:</strong> 123 456 789</p>
+                <div class="mapa" style="background-color: #ccc; height: 200px;">Mapa aquí</div>
+            </div>
         </div>
 
         <footer>
