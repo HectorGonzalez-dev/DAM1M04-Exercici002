@@ -23,6 +23,17 @@ nav {
     position: fixed;
     top: 0;
     width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* Separación entre los enlaces */
+}
+
+nav a {
+    color: #2e2b3f;
+}
+
+nav a:hover {
+    text-decoration: none;
 }
 
 /* Footer de todas las páginas */
